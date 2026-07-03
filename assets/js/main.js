@@ -1,0 +1,1 @@
+function filterCards(){const q=(document.getElementById('searchInput')?.value||'').toLowerCase();document.querySelectorAll('[data-card]').forEach(c=>{c.style.display=c.getAttribute('data-search').toLowerCase().includes(q)?'':'none'})}
